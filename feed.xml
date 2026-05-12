@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Construction Facts – Short Feed</title>
+    <link>https://example.com/construction</link>
+    <description>Short, high‑impact construction facts for website display.</description>
+    <language>en-us</language>
+
+    <item>
+      <title>World’s Tallest Building</title>
+      <guid>short-001</guid>
+      <description>The Burj Khalifa stands 828 m tall, the tallest structure on Earth.</description>
+    </item>
+
+    <item>
+      <title>World’s Longest Bridge</title>
+      <guid>short-002</guid>
+      <description>China’s Danyang‑Kunshan Grand Bridge spans 164 km.</description>
+    </item>
+
+    <item>
+      <title>World’s Longest Structure</title>
+      <guid>short-003</guid>
+      <description>The Great Wall of China stretches over 21,000 km.</description>
+    </item>
+
+    <item>
+      <title>Oldest Wooden Building</title>
+      <guid>short-004</guid>
+      <description>Japan’s Horyuji Pagoda was built in 607 AD.</description>
+    </item>
+
+    <item>
+      <title>Most Expensive Project</title>
+      <guid>short-005</guid>
+      <description>Saudi Arabia’s NEOM “The Line” will cost $1.5 trillion.</description>
+    </item>
+
+    <item>
+      <title>Global Brick Production</title>
+      <guid>short-006</guid>
+      <description>1.5 trillion bricks are produced each year.</description>
+    </item>
+
+    <item>
+      <title>Steel Consumption</title>
+      <guid>short-007</guid>
+      <description>Construction uses 52% of all steel produced worldwide.</description>
+    </item>
+
+    <item>
+      <title>Bamboo Growth</title>
+      <guid>short-008</guid>
+      <description>Bamboo can grow one meter per day and is highly sustainable.</description>
+    </item>
+
+    <item>
+      <title>Lumber Production</title>
+      <guid>short-009</guid>
+      <description>China leads global lumber output at 423M m³ annually.</description>
+    </item>
+
+    <item>
+      <title>Concrete Consumption</title>
+      <guid>short-010</guid>
+      <description>Humans consume 30B tons of concrete each year.</description>
+    </item>
+
+    <item>
+      <title>BIM Market Growth</title>
+      <guid>short-011</guid>
+      <description>The BIM market will reach $25B by 2030.</description>
+    </item>
+
+    <item>
+      <title>Drone Adoption</title>
+      <guid>short-012</guid>
+      <description>Construction is the #2 industry for drone use.</description>
+    </item>
+
+    <item>
+      <title>Construction Robots</title>
+      <guid>short-013</guid>
+      <description>Construction robotics is growing at 17.5% annually.</description>
+    </item>
+
+    <item>
+      <title>3D Printing in Construction</title>
+      <guid>short-014</guid>
+      <description>3D‑printed construction will reach $3.3B by 2031.</description>
+    </item>
+
+    <item>
+      <title>Worker Shortage</title>
+      <guid>short-015</guid>
+      <description>The U.S. needs over 500,000 additional construction workers.</description>
+    </item>
+
+    <item>
+      <title>Women in Construction</title>
+      <guid>short-016</guid>
+      <description>Women own 13% of construction firms.</description>
+    </item>
+
+    <item>
+      <title>Highest Construction
